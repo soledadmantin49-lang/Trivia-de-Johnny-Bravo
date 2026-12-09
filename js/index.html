@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- La cabecera contiene metadatos y la configuración visual básica del documento. -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Juego de trivia sobre Johnny Bravo">
+
+    <!-- Título que aparecerá en la pestaña del navegador. -->
+    <title>Trivia de Johnny Bravo</title>
+
+    <!-- Hoja de estilos con la apariencia inspirada en Johnny Bravo. -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Script encargado de controlar la lógica del juego. -->
+    <script src="script.js" defer></script>
+</head>
+
+<!-- El cuerpo incluye todo el contenido visible del juego. -->
+<body>
+    <!-- Cabecera principal con la identidad y el objetivo del juego. -->
+    <header>
+        <h1>Trivia de Johnny Bravo</h1>
+        <p>¿Cuánto sabes del rey de los músculos y el ego?</p>
+    </header>
+
+    <!-- Contenido principal que contiene la interacción del juego. -->
+    <main>
+        <!-- Sección que muestra el progreso y la puntuación. -->
+        <section aria-label="Estado del juego">
+            <p>Pregunta: <span id="numero-pregunta">1</span></p>
+            <p>Puntuación: <span id="puntuacion">0</span></p>
+        </section>
+
+        <!-- Artículo dedicado a la pregunta y sus opciones de respuesta. -->
+        <article aria-labelledby="titulo-pregunta">
+            <!-- Texto que será reemplazado por cada pregunta. -->
+            <h2 id="titulo-pregunta">¿Cuál es el nombre del personaje principal?</h2>
+
+            <!-- Lista de respuestas disponibles. -->
+            <form id="formulario-respuesta">
+                <fieldset>
+                    <legend>Selecciona una respuesta</legend>
+
+                    <label>
+                        <input type="radio" name="respuesta" value="0">
+                        Johnny Bravo
+                    </label>
+
+                    <label>
+                        <input type="radio" name="respuesta" value="1">
+                        Carl
+                    </label>
+
+                    <label>
+                        <input type="radio" name="respuesta" value="2">
+                        Suzy
+                    </label>
+
+                    <label>
+                        <input type="radio" name="respuesta" value="3">
+                        Chico Bravo
+                    </label>
+                </fieldset>
+
+                <!-- Botón para validar la respuesta seleccionada. -->
+                <button type="submit">Responder</button>
+            </form>
+        </article>
+
+        <!-- Área reservada para comunicar aciertos, errores o el final. -->
+        <section id="resultado" aria-live="polite">
+            <p>¡Prepárate para demostrar tu conocimiento!</p>
+        </section>
+    </main>
+
+    <!-- Pie de página con información básica del juego. -->
+    <footer>
+        <p>Juego de trivia creado con HTML, CSS y JavaScript.</p>
+    </footer>
+</body>
+
+</html>
